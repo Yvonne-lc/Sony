@@ -1,0 +1,74 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5086700 */
+  src: url('//at.alicdn.com/t/c/font_5086700_41jrsk4zckt.woff2?t=1766460966975') format('woff2'),
+       url('//at.alicdn.com/t/c/font_5086700_41jrsk4zckt.woff?t=1766460966975') format('woff'),
+       url('//at.alicdn.com/t/c/font_5086700_41jrsk4zckt.ttf?t=1766460966975') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-show:before {
+  content: "\e760";
+}
+
+.icon-hide:before {
+  content: "\e83d";
+}
+
+.icon-right:before {
+  content: "\e7eb";
+}
+
+.icon-left:before {
+  content: "\e7ec";
+}
+
+.icon-send:before {
+  content: "\e6d5";
+}
+
+.icon-register:before {
+  content: "\e605";
+}
+
+.icon-phone:before {
+  content: "\e611";
+}
+
+.icon-email:before {
+  content: "\e66f";
+}
+
+.icon-login:before {
+  content: "\e66a";
+}
+
+.icon-user:before {
+  content: "\e677";
+}
+
+.icon-password:before {
+  content: "\e617";
+}
+
+.icon-phone1:before {
+  content: "\e6c2";
+}
+
+.icon-laptop:before {
+  content: "\e7d7";
+}
+
+.icon-customerservice-fill:before {
+  content: "\e869";
+}
+
+.icon-search:before {
+  content: "\e8ef";
+}

@@ -1,0 +1,161 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul,
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    width: 100%;
+}
+
+/* header */
+header{
+    background-color: #000;
+}
+.header-container{
+    width: 1400px;
+    height: 76px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.header-container .logo{
+    width: 150px;
+    margin-left: 10px;
+    margin-right: 40px;
+}
+
+/* 导航栏 */
+.header-nav .nav-list{
+    width: 800px;
+    display: flex;
+    justify-content: space-around;
+}
+.nav-list .nav-item{
+    height: 76px;
+    line-height: 76px;
+    padding: 0 20px;
+    position: relative;
+}
+.nav-item a{
+    color: #fff;
+    font-weight: bold;
+}
+.nav-item .menu {
+    display: none;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    text-align: center;
+    background-color: #fff;
+    z-index: 10;
+}
+.nav-item .menu a{
+    color: #000;
+    display: block;
+    border-bottom: 1px solid #000;
+}
+.nav-list .nav-item:hover{
+    background-color: #fff;
+}
+.nav-list .nav-item:hover .menu{
+    display: block;
+}
+.nav-list .nav-item:hover>a{
+    color: #10a0d5;
+}
+.nav-item a:hover{
+    color: #10a0d5;
+}
+
+/* 功能区 */
+.action{
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+}
+.action form{
+    width: 250px;
+    height: 30px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+.action form input{
+    width: 220px;
+    outline: none;
+    border: none;
+    padding: 5px 10px;
+}
+.action form button{
+    width: 30px;
+    border: none;
+    padding: 5px;
+    background-color: #fff;
+}
+.action form button:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+}
+.action a{
+    color: #fff;
+    font-weight: bold;
+}
+.action a:hover{
+    color: #10a0d5;
+}
+
+/* footer */
+.footer{
+    background-color: #000;
+}
+.footer-container{
+    width: 1400px;
+    padding: 20px 0;
+    margin: 0 auto;
+    text-align: center;
+}
+.footer-container .footer-top{
+    margin: 20px 0;
+    border-top: 2px solid #fff;
+    display: flex;
+    justify-content: space-around;
+}
+.footer-top h3{
+    color: #787878;
+    font-size: 20px;
+    margin: 10px 0;
+}
+.footer-top a{
+    display: block;
+    color: #fff;
+    margin: 6px 0;
+}
+.footer-top div:last-child{
+    text-align: left;
+}
+.footer-top div:last-child span{
+    margin-right: 5px;
+}
+.footer-bottom p{
+    color: #fff;
+    margin: 10px 0;
+}
+.footer-bottom a{
+    color: #787878;
+    margin: 5px 10px;
+}
+.footer-bottom a:hover{
+    color: #fff;
+}
+.footer-container .last p{
+    margin: 20px 0;
+    font-size: 18px;
+    color: #0a83d7;
+}

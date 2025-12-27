@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony - 登录/注册</title>
+    <link rel="stylesheet" href="./css/iconfont.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="./index.html"><img src="./imgs/logo.png" alt="Sony"></a>
+            </div>
+            <div class="home">
+                <a href="./index.html" class="login">返回首页</a> 
+            </div>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="auth-box">
+            <div class="auth-tabs">
+                <div class="auth-tab active" id="login-tab">登录</div>
+                <div class="auth-tab" id="register-tab">注册</div>
+            </div>
+            
+            <!-- 登录表单 -->
+            <form id="login-form" class="auth-form active">
+                <div class="form-group">
+                    <label for="login-user"><span class="iconfont icon-user"></span>账号</label>
+                    <input type="text" id="login-user" class="form-control" placeholder="请输入您的账号">
+                </div>
+                
+                <div class="form-group">
+                    <label for="login-password"><span class="iconfont icon-password"></span>密码</label>
+                    <div class="password-container">
+                        <input type="password" id="login-password" class="form-control" placeholder="请输入密码">
+                        <button type="button" class="toggle-password" id="toggle-login-password"><span class="iconfont icon-show"></span></button>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn"><span class="iconfont icon-login"></span>登录</button>
+                
+                <div class="signup-link">
+                    还没有账户？ <a href="#" id="go-to-register">立即注册</a>
+                </div>
+            </form>
+            
+            <!-- 注册表单 -->
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label for="register-name"><span class="iconfont icon-user"></span>昵称</label>
+                    <input type="text" id="register-name" class="form-control" placeholder="请输入您的昵称">
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-email"><span class="iconfont icon-email"></span>电子邮件</label>
+                    <input type="text" id="register-email" class="form-control" placeholder="请输入电子邮箱">
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-password"><span class="iconfont icon-password"></span>密码</label>
+                    <div class="password-container">
+                        <input type="password" id="register-password" class="form-control" placeholder="请设置密码（至少8位）">
+                        <button type="button" class="toggle-password" id="toggle-register-password"><span class="iconfont icon-show"></span></button>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-confirm-password"><span class="iconfont icon-password"></span>确认密码</label>
+                    <div class="password-container">
+                        <input type="password" id="register-confirm-password" class="form-control" placeholder="请再次输入密码">
+                        <button type="button" class="toggle-password" id="toggle-confirm-password"><span class="iconfont icon-show"></span></button>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn"><span class="iconfont icon-register"></span>创建账户</button>
+                
+                <div class="signup-link">
+                    已有账户？ <a href="#" id="go-to-login">立即登录</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 索尼（中国）有限公司 版权所有</p>
+                <p>京ICP备xxxxxxxx号</p>
+                <a href="#">法律声明</a>
+                <a href="#">隐私政策</a>
+                <a href="#">Cookie政策</a>
+                <a href="#">网站地图</a>
+            </div>
+            <div class="last">
+                <p>25216950226 &copy;王顺轩</p>
+            </div>
+        </div>
+    </footer> 
+</body>
+<script src="./js/login.js"></script>
+</html>

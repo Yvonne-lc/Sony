@@ -1,0 +1,160 @@
+.header-container {
+    justify-content: space-between;
+}
+
+.home a {
+    color: #fff;
+    font-weight: bold;
+}
+
+.home a:hover {
+    color: #0066cc;
+}
+
+.container {
+    width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-box {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    width: 480px;
+}
+
+.auth-tabs {
+    display: flex;
+    background-color: #000;
+    height: 60px;
+}
+
+.auth-tab {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.auth-tab.active {
+    background-color: #0066cc;
+}
+
+.auth-form {
+    padding: 45px;
+    display: none;
+}
+
+.auth-form.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #333;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-control:focus {
+    border-color: #0066cc;
+    outline: none;
+}
+
+.password-container {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 2;
+}
+
+.btn {
+    width: 100%;
+    padding: 17px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn:hover {
+    background-color: #0052a3;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+    font-size: 15px;
+}
+
+.signup-link a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* 错误提示样式 */
+.error-message {
+    color: #d70000;
+    font-size: 14px;
+    margin-top: 5px;
+    height: 20px;
+}
+
+.form-control.error {
+    border-color: #d70000;
+}
+
+a {
+    color: #0066cc;
+}
+
+a:hover {
+    color: #0052a3;
+}
